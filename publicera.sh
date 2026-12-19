@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 shopt -s nullglob
 
 KURS="Krisledarskap"
-KURSKOD="1SÄ35S, 1SÄ40S"
+KURSKOD="1SÄ12R"
 LARARE="KA"
 
 falt() { sed -n "$1" "$2" | head -n 1; }
@@ -35,7 +35,6 @@ body { margin: 0; background: #fff; color: var(--text); font-family: var(--serif
 .etikett.accent { color: var(--accent); }
 .etikett.dampad { color: var(--dampad); }
 h1 { font-family: var(--sans); font-size: 1.85rem; line-height: 1.15; margin: 0; }
-.under { font-family: var(--sans); font-size: 1.08rem; color: var(--dampad); margin: .35rem 0 0; }
 .huvud { padding-bottom: 1.6rem; }
 h2 { font-family: var(--sans); font-size: 1.08rem; margin: 1.6rem 0 .5rem; }
 ol { list-style: none; margin: 0; padding: 0; counter-reset: lektion; }
@@ -59,8 +58,8 @@ footer { margin-top: 2rem; border-top: 1px solid var(--linje); padding-top: .5re
 <body>
 <div class="sida">
 <div class="rad huvud">
-  <div><div class="etikett accent">Lektioner</div><div class="etikett dampad">$KURSKOD</div></div>
-  <div><h1>$KURS</h1><p class="under">Presentationer</p></div>
+  <div><div class="etikett accent">Presentationer</div><div class="etikett dampad">$KURSKOD</div></div>
+  <div><h1>$KURS</h1></div>
 </div>
 <ol>
 EOF
