@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 shopt -s nullglob
 
 KURS="Krisledarskap"
-KURSKOD="1SÄ12R"
+KURSKOD=""
 LARARE="KA"
 
 falt() { sed -n "$1" "$2" | head -n 1; }
