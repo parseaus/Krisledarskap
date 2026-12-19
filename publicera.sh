@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 shopt -s nullglob
 
 KURS="Krisledarskap"
-KURSKOD="1SÄ12R"
+KURSKOD="1SÄ35S, 1SÄ40S"
 LARARE="KA"
 
 falt() { sed -n "$1" "$2" | head -n 1; }
@@ -66,8 +66,8 @@ footer { margin-top: 2rem; border-top: 1px solid var(--linje); padding-top: .5re
 EOF
 
 n=0
-for f in *.html; do
-  [ "$f" = "index.html" ] && continue
+for f in lektioner/*.html; do
+  [ -e "$f" ] || continue
   n=$((n+1))
   titel=$(falt 's:.*<title>\(.*\)</title>.*:\1:p' "$f")
   over=$(falt 's:.*<p class="ks-overrubrik">\(.*\)</p>.*:\1:p' "$f")
@@ -75,7 +75,7 @@ for f in *.html; do
   datum=$(falt 's:.*<span class="ks-etk">Datum</span>\([0-9-]*\).*:\1:p' "$f")
   echo "<li><a href=\"$f\">"
   echo "<span><span class=\"nr\"></span><span class=\"etikett dampad\">${datum}</span></span>"
-  echo "<span><span class=\"titel\">${titel:-${f%.html}}</span>"
+  echo "<span><span class=\"titel\">${titel:-$(basename "$f" .html)}</span>"
   [ -n "$over" ]  && echo "<span class=\"beskr\">$over</span>"
   [ -n "$under" ] && echo "<span class=\"beskr\">$under</span>"
   echo "</span></a></li>"
