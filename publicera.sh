@@ -83,7 +83,7 @@ done
 
 cat <<EOF
 </ol>
-<footer class="etikett dampad">$KURS · $KURSKOD · $LARARE · Uppdaterad $(date +%F)</footer>
+<footer class="etikett dampad">$(date +%F) · $LARARE</footer>
 </div>
 </body>
 </html>

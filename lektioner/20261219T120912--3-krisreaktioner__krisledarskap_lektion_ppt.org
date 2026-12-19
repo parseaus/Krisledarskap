@@ -2,7 +2,7 @@
 #+SUBTITLE: Hur reagerar vi - och andra - i en krissituation
 #+AUTHOR: Kim Alfredsson
 #+DATE: 2026-12-19
-#+OVERRUBRIK: Lektion 2
+#+OVERRUBRIK: Lektion 3
 #+DOKTYP: Presentation
 #+KURSKOD: 
 #+KURS: Krisledarskap
