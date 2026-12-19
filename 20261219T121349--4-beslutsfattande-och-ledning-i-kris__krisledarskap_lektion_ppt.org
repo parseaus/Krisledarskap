@@ -1,0 +1,331 @@
+#+TITLE: Beslutsfattande och ledning i kris
+#+SUBTITLE:
+#+AUTHOR: Kim Alfredsson
+#+DATE: 2026-12-19
+#+OVERRUBRIK: Lektion 4 och 5
+#+DOKTYP: Presentation
+#+KURSKOD: 
+#+KURS: Krisledarskap
+#+FAKTA: Plats=
+#+TITELFARG: 
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+
+* Dagens lärandemål
+:PROPERTIES:
+:TYP:      larandemal
+:END:
+
+* Krisledarskap
+
+* Beslutsfattande
+- Effektiva beslutsfattare
+- Träning, övning, mental förberedelse
+- Alla beslut spelar roll
+- Tid...
+- Erfarenhet
+
+* Förenklad modell för beslutsfattande
+#+begin_export html
+<style>
+  .reveal .dm {
+    display: grid;
+    grid-template-columns: 1fr 3.5em;
+    font-size: 0.55em;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+  .reveal .dm .main { text-align: center; }
+  .reveal .dm .box {
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 0.5em 1em;
+    background: #f4f4f4;
+    color: #222;
+  }
+  .reveal .dm .box small { display: block; font-style: italic; }
+  .reveal .dm .s1 { background: #5b8def; color: #fff; border-color: #3a66c0; }
+  .reveal .dm .s2 { background: #e0623b; color: #fff; border-color: #b04520; }
+  .reveal .dm .act { display: inline-block; font-weight: 700; padding: 0.3em 1.2em; }
+  .reveal .dm .down { font-size: 1.4em; line-height: 1.2; color: #666; }
+  .reveal .dm .infl { font-weight: 700; }
+  .reveal .dm .scale {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0.3em 0;
+  }
+  .reveal .dm .scale::after {
+    content: "◀━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▶";
+    position: absolute;
+    left: 0; right: 0; bottom: -0.9em;
+    text-align: center;
+    color: #666;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  .reveal .dm .scale span { text-align: center; }
+  .reveal .dm .modes { margin-bottom: 1.2em; font-style: italic; font-weight: 700; }
+  .reveal .dm .fb {
+    border-right: 4px solid #333;
+    margin: 1.2em 0 1.2em 0.8em;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .reveal .dm .fb::before {
+    content: "◀";
+    position: absolute;
+    top: -0.75em; right: -0.45em;
+    transform: rotate(45deg);
+    color: #333;
+  }
+  .reveal .dm .fb span {
+    writing-mode: vertical-rl;
+    letter-spacing: 0.3em;
+    font-weight: 700;
+    padding-left: 0.5em;
+  }
+</style>
+
+<div class="dm">
+  <div class="main">
+    <div class="box s1">
+      <b>Stage 1. ASSESS THE SITUATION</b>
+      <small>(What's the problem?)</small>
+    </div>
+    <div class="down">⇩</div>
+    <div class="infl fragment">Influences</div>
+    <div class="scale fragment">
+      <span>Risk – low<br>Time – ample</span>
+      <span>Risk – high<br>Time – limited</span>
+    </div>
+    <div class="down fragment">⇩</div>
+    <div class="box s2 fragment">
+      <b>Stage 2. MAKE A DECISION</b>
+      <small>(What shall I do?)</small>
+    </div>
+    <div class="scale modes fragment">
+      <span>Creative</span>
+      <span>Analytical</span>
+      <span>Rule-based</span>
+      <span>Intuitive</span>
+    </div>
+    <div class="down fragment">⇩</div>
+    <div class="box act fragment">Select a course of action</div>
+    <div class="down fragment">⇩</div>
+    <div class="box act fragment">Implement a course of action</div>
+  </div>
+  <div class="fb fragment"><span>FEEDBACK</span></div>
+</div>
+#+end_export
+
+* Regelbaserat beslut: Muster
+* Regelbaserat beslut: Muster
+
+#+begin_export html
+<style>
+  .reveal .flow { width: 100%; }
+  .reveal .flow svg { width: 100%; height: auto; max-height: 80vh; }
+  .flow .bx   { fill: #f4f4f4; stroke: #333; stroke-width: 1.5; }
+  .flow .el   { fill: #fff;    stroke: #333; stroke-width: 1.5; }
+  .flow text  { font-family: inherit; font-size: 13px; fill: #222; text-anchor: middle; }
+  .flow .lbl  { font-size: 12px; font-style: italic; font-weight: 700; text-anchor: start; }
+  .flow .lblr { font-size: 12px; font-style: italic; font-weight: 700; text-anchor: end; }
+  .flow .ln   { stroke: #444; stroke-width: 3; fill: none; marker-end: url(#ah); }
+  .flow .note { font-style: italic; text-anchor: end; }
+</style>
+
+<div class="flow">
+<svg viewBox="0 0 880 560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <!-- Noder -->
+  <rect class="bx" x="100" y="35" width="140" height="40"/>
+  <text x="170" y="60">Location of incident</text>
+
+  <ellipse class="el" cx="420" cy="55" rx="75" ry="36"/>
+  <text x="420" y="51">Is the Temporary</text><text x="420" y="67">Refuge safe?</text>
+
+  <rect class="bx" x="720" y="35" width="120" height="40"/>
+  <text x="780" y="60">Normal muster</text>
+
+  <ellipse class="el" cx="780" cy="150" rx="75" ry="36"/>
+  <text x="780" y="140">Routes to</text><text x="780" y="155">Temporary Refuge</text><text x="780" y="170">safe?</text>
+
+  <rect class="bx" x="525" y="132" width="110" height="36"/>
+  <text x="580" y="155">PA: Muster</text>
+
+  <rect class="bx" x="715" y="253" width="130" height="44"/>
+  <text x="780" y="271">Identify &amp; direct</text><text x="780" y="287">via safe routes</text>
+
+  <ellipse class="el" cx="350" cy="185" rx="75" ry="36"/>
+  <text x="350" y="181">Mustering at</text><text x="350" y="197">lifeboats safe?</text>
+
+  <rect class="bx" x="445" y="233" width="110" height="44"/>
+  <text x="500" y="251">Alternative</text><text x="500" y="267">Muster</text>
+
+  <rect class="bx" x="175" y="243" width="100" height="44"/>
+  <text x="225" y="261">Muster at</text><text x="225" y="277">lifeboats</text>
+
+  <ellipse class="el" cx="500" cy="365" rx="75" ry="36"/>
+  <text x="500" y="353">Routes to</text><text x="500" y="368">Alternative Muster</text><text x="500" y="383">safe?</text>
+
+  <rect class="bx" x="665" y="347" width="150" height="56"/>
+  <text x="740" y="366">PA: Muster at</text><text x="740" y="381">Alternative Muster</text><text x="740" y="396">Points</text>
+
+  <rect class="bx" x="435" y="478" width="130" height="44"/>
+  <text x="500" y="496">Identify &amp; direct</text><text x="500" y="512">via safe routes</text>
+
+  <ellipse class="el" cx="225" cy="365" rx="75" ry="36"/>
+  <text x="225" y="361">Routes to</text><text x="225" y="377">lifeboats safe?</text>
+
+  <rect class="bx" x="285" y="458" width="130" height="44"/>
+  <text x="350" y="476">Identify &amp; direct</text><text x="350" y="492">via safe routes</text>
+
+  <rect class="bx" x="45" y="448" width="110" height="44"/>
+  <text x="100" y="466">PA: Muster</text><text x="100" y="482">at lifeboats</text>
+
+  <!-- Pilar -->
+  <path class="ln" d="M240,55 H343"/>
+  <path class="ln" d="M495,55 H718"/>
+  <path class="ln" d="M780,75 V112"/>
+  <path class="ln" d="M705,150 H637"/>
+  <path class="ln" d="M780,186 V251"/>
+  <path class="ln" d="M390,88 L365,148"/>
+  <path class="ln" d="M350,221 V255 H443"/>
+  <path class="ln" d="M275,185 H225 V241"/>
+  <path class="ln" d="M500,277 V327"/>
+  <path class="ln" d="M575,365 H663"/>
+  <path class="ln" d="M500,401 V476"/>
+  <path class="ln" d="M225,287 V327"/>
+  <path class="ln" d="M225,401 V480 H283"/>
+  <path class="ln" d="M150,365 H100 V446"/>
+
+  <!-- Ja/Nej -->
+  <text class="lbl"  x="605" y="47">Yes</text>
+  <text class="lbl"  x="650" y="142">Yes</text>
+  <text class="lbl"  x="790" y="222">No</text>
+  <text class="lblr" x="385" y="125">No</text>
+  <text class="lblr" x="343" y="245">No</text>
+  <text class="lbl"  x="240" y="177">Yes</text>
+  <text class="lbl"  x="610" y="357">Yes</text>
+  <text class="lbl"  x="510" y="440">No</text>
+  <text class="lbl"  x="235" y="440">No</text>
+  <text class="lbl"  x="110" y="357">Yes</text>
+
+  <text class="note" x="860" y="545">PA: tannoy announcement</text>
+</svg>
+</div>
+#+end_export
+
+* Initiala skeendet
+- Rutiner
+- SOP
+- VCM
+
+* Direkt ledarskap
+
+** Tydlighet
+* Snabba beslut
+/"Fatta snabba beslut; Först informellt - göra rätt sen"/
+
+* FOR-DEC
+* STARK
+* OBO
+
+* Kommunikation med passagerare
+
+* PA-utrop
+Vad vill vi åstadkomma?
+
+Information, avdramatisering, minska osäkerhet och stress
+* PA-utrop
+- Ljud-immunitet
+- Tala sanning
+- Vem bör tala?
+- Fackuttryck... Assembly station vs. muster station
+
+* PA-utrop
+"Kaptenen" har större förtroende än "Befälhavaren"
+
+* PA-utrop
+- Att tala fritt...
+- Färdigskrivna meddelanden
+- Stödord
+- Förinspelat
+* Påverkan av utrop
+- Hörde inte meddelanden...?
+- Förstärka meddelanden?
+- Fackuttryck... Assembly station vs. Muster station
+
+* Information till besättningen
+5-punktmodellen...
+
+* Kommunikation
+#+BEGIN_EXPORT html
+<iframe
+  data-src="https://www.youtube.com/embed/4MtWxnRBVvg?start=645"
+  title="Sinking of the Concordia caught on camera"
+  width="800"
+  height="450"
+  style="border: 0;"
+  allow="autoplay; encrypted-media; picture-in-picture"
+  allowfullscreen>
+</iframe>
+#+END_EXPORT
+
+* Vad går ofta fel?
+- För många budskap samtidigt
+- Otydliga roller
+- För få synliga besättningsmedlemmar
+- Information i fel miljö
+
+* Viking Sky
+#+BEGIN_EXPORT html
+<iframe
+  data-src="https://www.youtube.com/embed/_iY6ZtIDYX8?start=360"
+  title="The Viking Sky cruise disaster: True terror on board"
+  width="800"
+  height="450"
+  style="border: 0;"
+  allow="autoplay; encrypted-media; picture-in-picture"
+  allowfullscreen>
+</iframe>
+#+END_EXPORT
+* Instruktioner :noexport:
+Den här rubriken exporteras inte. Ta bort den när du är nöjd.
+
+** Kommandon
+- SPC m S : exportera och öppna presentationen
+- SPC m P : exportera, git commit och push
+- M-x kslides-ny-presentation : skapa en ny presentation
+
+** Titelsidan (rader överst)
+- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
+- #+KURSKOD: och #+KURS: visas i rutan Kurs längst ned på titelsidan
+- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
+- #+TITELFARG: bakgrundsfärg (standard är gult, #FAE04B)
+- #+LOGGA: ../bilder/logga.png
+- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
+
+** Slidetyper
+Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
+avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
+Typen uppgift ger grå bakgrund.
+
+** Bilder och media
+- Bild: [[file:../bilder/namn.jpg]]
+- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
+- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
+- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
+
+** Publicera
+Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.

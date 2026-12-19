@@ -1,0 +1,78 @@
+#+TITLE: Introduktion
+#+SUBTITLE:
+#+AUTHOR:
+#+DATE: 2026-12-19
+#+OVERRUBRIK: Krisledarskap
+#+DOKTYP:
+#+KURSKOD: 1SÄ35S, 1SÄ40S
+#+KURS:
+#+FAKTA: Plats=
+#+TITELFARG:
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+
+* Mål - enligt kursplan
+
+** Kunskap och förståelse
+- beskriva reaktioner vid stress- och krissituationer ombord
+- förklara betydelsen av säkerhetsorganisationens rutiner vid en nödsituation
+
+** Färdighet och förmåga
+- tillämpa säkerhetsorganisationens rutiner vid en nödsituation ombord på ett fartyg
+- utnyttja de mänskliga resurser som finns ombord vid en nödsituation på ett optimalt sätt
+- tillämpa krishantering ombord
+- kommunicera med besättning och passagerare, på ett betryggande sätt, under och efter en nödsituation
+- visa förmåga att fungera som arbetsledare vid en nödsituation ombord
+
+** Värderingsförmåga och förhållningssätt
+- värdera risker vid en nödsituation
+
+* Examination
+1. Vecka 51 & 52: *Två praktiska övningar*
+2. Vecka 1: *Gruppuppgift: Planering och genomförande av övning*
+3. 12/1 14.00-18.00: *Tentamen Samtidigt som SSO-tentamen*
+
+* Kurslitteratur
+- Kompendie på Moodle
+- Övrigt material delas ut under lektionstid eller på Moodle
+
+* Planering
+Lektion 1: *Introduktion, säkerhetsbestämmelser*
+
+Lektion 2: *Nödplaner, nödrutiner och mönstringslistor samt övningsplanering*
+
+Lektion 3: *Mänskligt beteende och stressreaktioner*
+
+Lektion 4: *Ledarskap i kris*
+
+Lektion 5: *Kommunikation i krissituation*
+* Instruktioner :noexport:
+Den här rubriken exporteras inte. Ta bort den när du är nöjd.
+
+** Kommandon
+- SPC m S : exportera och öppna presentationen
+- SPC m P : exportera, git commit och push
+- M-x kslides-ny-presentation : skapa en ny presentation
+
+** Titelsidan (rader överst)
+- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
+- #+DOKTYP: etikett uppe till vänster
+- #+KURSKOD: och #+KURS: visas på titelsidan
+- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
+- #+TITELFARG: bakgrundsfärg, t.ex. #FAE04B
+- #+LOGGA: ../bilder/logga.png
+- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
+
+** Slidetyper
+Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
+avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
+Typen uppgift ger grå bakgrund.
+
+** Bilder och media
+- Bild: [[file:../bilder/namn.jpg]]
+- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
+- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
+- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
+
+** Publicera
+Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.

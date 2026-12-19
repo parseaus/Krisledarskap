@@ -1,0 +1,194 @@
+#+TITLE: Säkerhetsbestämmelser
+#+SUBTITLE:
+#+AUTHOR: Kim Alfredsson
+#+DATE: 2026-12-19
+#+OVERRUBRIK: Lektion 1 · Introduktion till Krisledarskap och Mänskligt beteende
+#+DOKTYP: Presentation
+#+KURSKOD: 
+#+KURS: Krisledarskap
+#+FAKTA: Plats=
+#+TITELFARG: 
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+
+* Varför
+[[./bilder/pax.jpg]]
+
+* Ocenaos
+#+begin_export html
+<iframe data-src="https://www.youtube-nocookie.com/embed/aCiuK7qcxU4?start=230&rel=0"
+        width="960" height="540"
+        title="The Story Of The Oceanos"
+        frameborder="0"
+        allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen></iframe>
+#+end_export
+
+#+begin_notes
+Starta vid 3:50. Video: Bright Sun Films, 14:48 min.
+#+end_notes
+
+#+begin_notes
+Tid: 10 min.
+#+end_notes
+
+* IMO - ISM
+#+begin_kolumner
+#+begin_kolumn
+[[./bilder/herald-of-free-enterprise.jpg]]
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/scandinavian-star.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+* IMO - ISM
+- Herald of Free Enterprise
+  - /"All concerned in management (...) were guilty of fault (...) From top to bottom the body corporate was infected with the disease of sloppiness"/
+
+- Scandinavian Star
+  - /"Haverikommissionen uttalar (...) att det saknades överordnad ledning (...) i alla skeenden"/
+
+* ISM-koden
+
+- Kapitel 6: Om resurser och personal
+- Kapitel 7: Planer, instruktioner och checklistor för säkerhetsarbetet ombord
+- Kapitel 8: Beredskap för nödsituationer
+
+* Krisledarskap
+
+
+[[./bilder/estonia.jpg]]
+
+* Nu då?
+#+begin_kolumner
+#+begin_kolumn
+[[./bilder/sewol̈́.jpg]]
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/norman-atlantic.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+* \nbsp
+#+begin_kolumner
+#+begin_kolumn
+[[./bilder/yankee-harbor.png]]
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/repor-skrov.png]]
+#+end_kolumn
+#+end_kolumner
+* Vad har förändrats?
+#+begin_kolumner
+#+begin_kolumn
+[[./bilder/titanic.jpg]]
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/concordia-kapsejsad.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+* Vad har förändrats?
+
+| Titanic 1912                            | Costa Concordia 2012          |
+|-----------------------------------------+-------------------------------|
+| Död räkning, terrester, astro           | GPS, ECDIS, etc. etc          |
+| Visuell utkik                           | Radar, AIS, etc. etc.         |
+| Israpporter från andra fartyg via morse | Direkt uppdaterad information |
+| Livbåtar för ca 70% av pax              | Massa fler livbåtar           |
+| Shuffleboard och spelrum                | Isrink och vattenrutschbanor  |
+| Kollämpning                             | Dieselelektrisk framdrift     |
+| Öppningsbara ventiler                   | Kontrollerad inomhusmiljö     |
+
+* Vad har då inte förändrats?
+
+| Titanic 1912                              | Costa Concordia 2012                       |
+|-------------------------------------------+--------------------------------------------|
+| White Star Lines inofficiella flaggkapten | Sex år som befälhavare i Costa             |
+| Kände väl till riskerna med isberg        | Kände väl till risken med att gå nära land |
+| Strikt ledarskapsstruktur                 | Strikt ledarskapsstruktur                  |
+| WSL ville att jungfruresan skulle gå fort | "Sail-by" var uppmuntrat av Costa          |
+| Organisation vid evakuering var kaotisk   | Evakueringsorganisationen klappkass        |
+| Fartyget ej byggt för skadorna            | Fartyget ej byggt för skadorna            |
+* Vad skiljer passagerarfartyg från andra?
+
+* Andra krav
+:PROPERTIES:
+:TYP:      uppgift
+:END:
+Vilka regler specifika för passagerarfartyg känner ni till?
+* SOLAS ch. III - Section II
+[[./bilder/sektion-2.png]]
+* Konstruktionskrav etc... SOLAS II-2
+- Evakueringsanalys
+- LSA
+- Brandzoner
+- Läckstabilitet
+- SRTP
+- PA-system
+- Utrymningsvägar
+- Safe areas
+
+* SOLAS ch. III
+#+REAVEAL_ATTR: :frag (reveal)
+- Reg. 8: Mönstringslistor
+- Reg. 19: Övningar
+- Reg. 30: Passagerarövningar
+
+* ISM-koden sec. 8
+- Krav på nödprocedurer
+- Krav på övningsplaner
+
+* SOLAS ch. III
+#+REAVEAL_ATTR: :frag (reveal)
+- Nöduppgifter *skall* vara känd innan resan påbörjas
+- Passagerarövning
+  - Före eller /omedelbart/ efter resans påbörjan
+- Brand- och övergivandeövning
+- Pax delaktiga i övningar
+
+* SOLAS ch. III Reg. 19
+- "Damage Control"-övningar
+- Vattentäta dörrar
+- MES
+- Debriefing, återkoppling, förbättring
+
+* Evakuering
+Vad säger kraven om tid för evakuering?
+
+* Varför
+- Förstå vikten av tydligt ledarskap och klara roller
+- Kommunikation
+- "Mänskliga faktorn"
+- Nödprocedurer och *övning*
+
+* Instruktioner :noexport:
+Den här rubriken exporteras inte. Ta bort den när du är nöjd.
+
+** Kommandon
+- SPC m S : exportera och öppna presentationen
+- SPC m P : exportera, git commit och push
+- M-x kslides-ny-presentation : skapa en ny presentation
+
+** Titelsidan (rader överst)
+- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
+- #+KURSKOD: och #+KURS: visas i rutan Kurs längst ned på titelsidan
+- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
+- #+TITELFARG: bakgrundsfärg (standard är gult, #FAE04B)
+- #+LOGGA: ../bilder/logga.png
+- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
+
+** Slidetyper
+Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
+avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
+Typen uppgift ger grå bakgrund.
+
+** Bilder och media
+- Bild: [[file:../bilder/namn.jpg]]
+- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
+- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
+- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
+
+** Publicera
+Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.

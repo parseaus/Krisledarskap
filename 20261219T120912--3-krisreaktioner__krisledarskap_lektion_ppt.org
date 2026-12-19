@@ -1,0 +1,557 @@
+#+TITLE: Krisreaktioner
+#+SUBTITLE: Hur reagerar vi - och andra - i en krissituation
+#+AUTHOR: Kim Alfredsson
+#+DATE: 2026-12-19
+#+OVERRUBRIK: Lektion 2
+#+DOKTYP: Presentation
+#+KURSKOD: 
+#+KURS: Krisledarskap
+#+FAKTA: Plats=
+#+TITELFARG: 
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+
+* Dagens lärandemål
+:PROPERTIES:
+:TYP:      larandemal
+:END:
+
+* Krishantering - Trefasmodellen
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+1. Före krisen
+2. *Under krisen*
+3. Efter krisen
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/sally-2.jpg]]
+#+end_kolumn
+#+end_kolumner
+* Stress och krisreaktioner
+[[./bilder/stress-1.png]]
+* Stress
+#+ATTR_REVEAL: :frag (appear)
+- Kronisk stress
+  - relaterat till arbetsförhållanden etc.
+- Akut stress
+* Vad är stress?
+* Tolkning och hantering
+#+ATTR_REVEAL: :frag (appear)
+/"Sanningen bor i betraktarens öga"/
+
+#+ATTR_REVEAL: :frag (appear)
+Yttre "objektiva" verkligheten vs den inre "subjektiva"
+
+** Stressor
+#+REVEAL_HTML: <style>.reveal .sm{width:78%;margin:auto;text-align:center;font-size:.57em;color:#202526}.sm .sm-box{border:2px solid #87877f;border-radius:.55em;background:#eeece4;padding:.28em;color:#202526}.sm .sm-on{border:3px solid #40736b;background:#daf0e9}.sm .sm-title{font-weight:700}.sm .sm-detail{border-top:1px solid #a5ada6;margin-top:.25em;padding:.35em}.sm .sm-cols{display:grid;grid-template-columns:1fr 1fr;gap:1em;text-align:left}.sm .sm-line{height:.52em;width:2px;margin:auto;background:#87877f}</style>
+#+REVEAL_HTML: <div class="sm"><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Effekt</div></div></div>
+** Stressor
+[[./bilder/hagar-stressor.gif]]
+** Tolkning/uppfattning
+#+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Tolkning/uppfattning</div><div class="sm-detail">Är det hotfullt?<br>Vad kan jag göra?</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Effekt</div></div></div>
+** Bemästring/hantering
+#+begin_fraga
+Skriv ner två punkter: hur hanterar jag stress
+#+end_fraga
+** Bemästring/hantering
+#+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Bemästring/hantering</div><div class="sm-detail"><div class="sm-cols"><div><b>Probleminriktad</b><br>Planering<br>Söka information<br>Direkta handlingar</div><div><b>Känsloinriktad</b><br>Positivt tänkande<br>Självkontroll<br>Spänningsreducering<br>Önsketänkande<br>Distansering<br>Flykt</div></div></div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Effekt</div></div></div>
+
+** Effekt
+#+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Effekt</div><div class="sm-detail">Somatisk · Psykologisk · Social/funktionsmässig<br>På kort och lång sikt</div></div></div>
+
+
+** Försvarsmekanismer
+#+BEGIN_EXPORT html
+<style>.reveal .fm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45em;width:92%;margin:auto;text-align:left;font-size:.57em;color:#202526}.reveal .fm-box{background:#eeece4;border:2px solid #87877f;border-radius:.55em;padding:.35em .6em;line-height:1.24}.reveal .fm-grid > div:last-child{grid-column:1/-1}.reveal .fm-title{font-weight:700;color:#202526;border-bottom:1px solid #a5ada6;margin-bottom:.18em;padding-bottom:.12em}</style>
+<div class="fm-grid"><div class="fm-box fragment"><div class="fm-title">Regression</div><div>Återgår till ett tidigare utvecklingsstadium, till exempel genom känsloutbrott.</div></div><div class="fm-box fragment"><div class="fm-title">Förnekande</div><div>”Det här händer inte”</div></div><div class="fm-box fragment"><div class="fm-title">Projektion</div><div>”Jag är inte rädd, men du verkar livrädd”</div></div><div class="fm-box fragment"><div class="fm-title">Introjektion</div><div>”Samma problem som Stålmannen, kan han så kan jag”</div></div><div class="fm-box fragment"><div class="fm-title">Isolering</div><div>Tränger bort obehagliga känslor, yttre kontroll</div></div><div class="fm-box fragment"><div class="fm-title">Reaktionsbildning</div><div>”Sensation seeking”</div></div><div class="fm-box fragment"><div class="fm-title">Rationalisering</div><div>Förvisar inre känslor</div></div></div>
+#+END_EXPORT
+
+** Effekt
+#+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Effekt</div><div class="sm-detail">Somatisk · Psykologisk · Social/funktionsmässig<br>På kort och lång sikt</div></div></div>
+
+* Arousal
+[[./bilder/brandman.png]]
+
+* Vad händer i kroppen?
+#+ATTR_REVEAL: :frag (appear)
+- Hjärtat slår snabbare, blodtrycket stiger
+- Snabbare andning
+- Musklerna spänns, blodsockret ökar
+- Blicken smalnar av
+- Sinnena skärps
+- Smärtkänsligheten minskar
+- "Fjärilar" i magen
+
+* Hur ser vi vem som är stressad?
+
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+*Fly/fäkta*
+
+#+ATTR_REVEAL: :frag (appear)
+- hyperaktivitet
+- ilska
+- argumentativ
+- irritabilitet
+- "studsig"
+- aggressivitet
+- känsloutbrott
+
+#+end_kolumn
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+*Frys...*
+#+ATTR_REVEAL: :frag (appear)
+- "stänger av"
+- apatisk
+- bortkopplad från verkligheten
+#+end_kolumn
+#+END_kolumner
+* Vad händer med tänkandet?
+#+ATTR_REVEAL: :frag (appear)
+- Minnet påverkas
+- Koncentrationen påverkas
+- Förmågan att ta beslut...
+
+* RAST
+[[./bilder/rast.jpg]]
+* Passagerarna
+[[./bilder/passagerare-kryssning.png]]
+* Krisfaser
+:PROPERTIES:
+:END:
+
+#+begin_export html
+<style>
+  .reveal table.crisis {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 4px;
+    font-size: 0.7em;
+  }
+  .reveal table.crisis col.label { width: 16%; }
+  .reveal table.crisis th {
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .reveal table.crisis td {
+    text-align: center;
+    padding: 0.5em 0.3em;
+    color: #fff;
+    border-radius: 6px;
+  }
+  .crisis .pre    { background: #5b8def; }
+  .crisis .aware  { background: #8e6bd8; }
+  .crisis .during { background: #e0623b; }
+  .crisis .stop   { background: #c9a227; }
+  .crisis .post   { background: #3aa57a; }
+</style>
+
+<table class="crisis">
+  <colgroup>
+    <col class="label">
+    <col span="10">
+  </colgroup>
+  <tbody>
+    <tr class="fragment">
+      <th>Faktisk (A)</th>
+      <td colspan="2" class="pre">Före</td>
+      <td colspan="5" class="during">Under</td>
+      <td colspan="3" class="post">Efter</td>
+    </tr>
+    <tr class="fragment">
+      <th>Upplevd (B)</th>
+      <td colspan="5" class="pre">Före</td>
+      <td colspan="3" class="during">Under</td>
+      <td colspan="2" class="post">Efter</td>
+    </tr>
+    <tr class="fragment">
+      <th>Kombinerad (A+B)</th>
+      <td colspan="2" class="pre">Före</td>
+      <td colspan="2" class="aware">Medvetenhet</td>
+      <td colspan="3" class="during">Under</td>
+      <td colspan="1" class="stop">Stopp</td>
+      <td colspan="2" class="post">Efter</td>
+    </tr>
+  </tbody>
+</table>
+#+end_export
+* En modell för acceptans
+
+#+begin_export html
+<svg viewBox="0 0 900 430" style="width:100%;max-height:70vh" font-family="inherit" font-size="22">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <rect x="300" y="10" width="300" height="70" rx="8"/>
+    <path class="fragment" data-fragment-index="1" d="M380,80 L150,270" marker-end="url(#arr)"/>
+    <path class="fragment" data-fragment-index="2" d="M450,80 L450,270" marker-end="url(#arr)"/>
+    <path class="fragment" data-fragment-index="3" d="M520,80 L750,270" marker-end="url(#arr)"/>
+    <rect class="fragment" data-fragment-index="1" x="10"  y="275" width="280" height="130" rx="8"/>
+    <rect class="fragment" data-fragment-index="2" x="310" y="275" width="280" height="130" rx="8"/>
+    <rect class="fragment" data-fragment-index="3" x="610" y="275" width="280" height="130" rx="8"/>
+  </g>
+
+  <g fill="currentColor" text-anchor="middle">
+    <text x="450" y="55" font-weight="bold">Tar emot information</text>
+    <g class="fragment" data-fragment-index="1">
+      <text x="150" y="312" font-weight="bold">A</text>
+      <text x="150" y="345">Ignorera eller</text>
+      <text x="150" y="372">feltolka indikationer</text>
+    </g>
+    <g class="fragment" data-fragment-index="2">
+      <text x="450" y="312" font-weight="bold">B</text>
+      <text x="450" y="345">Undersöka, leta efter</text>
+      <text x="450" y="372">tecken på något ovanligt</text>
+    </g>
+    <g class="fragment" data-fragment-index="3">
+      <text x="750" y="312" font-weight="bold">C</text>
+      <text x="750" y="345">Acceptera att det finns</text>
+      <text x="750" y="372">en farlig situation</text>
+    </g>
+  </g>
+</svg>
+
+<p class="fragment" style="font-size:0.5em">
+  När tecknen på krisen blir tydligare flyttar grupp A till B och C.
+  När grupp B fått flera tecken går den vidare till C.
+</p>
+#+end_export
+* Beteende efter acceptans
+
+#+begin_export html
+<style>
+  .reveal .tree { text-align: center; font-size: 0.7em; }
+  .reveal .tree .root {
+    display: inline-block;
+    background: #333;
+    color: #fff;
+    padding: 0.6em 2em;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+  .reveal .tree .stem {
+    width: 2px;
+    height: 1.2em;
+    background: #888;
+    margin: 0 auto;
+  }
+  .reveal .tree .bar {
+    height: 2px;
+    background: #888;
+    margin: 0 12.5%;
+  }
+  .reveal .tree .branches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8em;
+  }
+  .reveal .tree .branch::before {
+    content: "";
+    display: block;
+    width: 2px;
+    height: 1.2em;
+    background: #888;
+    margin: 0 auto;
+  }
+  .reveal .tree .leaf {
+    color: #fff;
+    padding: 0.8em 0.4em;
+    border-radius: 6px;
+    min-height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tree .l1 { background: #5b8def; }
+  .tree .l2 { background: #e0623b; }
+  .tree .l3 { background: #3aa57a; }
+  .tree .l4 { background: #c9a227; }
+</style>
+
+<div class="tree">
+  <div class="root">Acceptans</div>
+  <div class="stem"></div>
+  <div class="bar"></div>
+  <div class="branches">
+    <div class="branch fragment"><div class="leaf l1">Självhjälp</div></div>
+    <div class="branch fragment"><div class="leaf l2">Attackerar hotet</div></div>
+    <div class="branch fragment"><div class="leaf l3">Varnar/instruerar andra</div></div>
+    <div class="branch fragment"><div class="leaf l4">Väntar på andras initiativ</div></div>
+  </div>
+</div>
+#+end_export
+* Reaktioner
+#+BEGIN_EXPORT html
+<style>
+.reveal .reaktionsstapel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.4em;
+  width: 92%;
+  margin: 0 auto;
+  text-align: left;
+  font-size: 0.72em;
+}
+.reveal .reaktionsstapel .reaktionsruta {
+  display: grid;
+  grid-template-columns: 2.4em minmax(0, 1fr);
+  align-items: center;
+  gap: 0.65em;
+  padding: 0.45em 0.65em;
+  border: 2px solid #87877f;
+  border-radius: 0.6em;
+  background: #eeece4;
+  color: #202526;
+  line-height: 1.25;
+}
+.reveal .reaktionsstapel .reaktionsnummer {
+  padding: 0.15em;
+  border: 1px solid #40736b;
+  border-radius: 0.35em;
+  background: #daf0e9;
+  text-align: center;
+  font-weight: 700;
+}
+</style>
+
+<div class="reaktionsstapel">
+  <div class="reaktionsruta fragment" data-fragment-index="0">
+    <span class="reaktionsnummer">I</span>
+    <span>Panik, totalt psykbryt, akut galenskap</span>
+  </div>
+  <div class="reaktionsruta fragment" data-fragment-index="1">
+    <span class="reaktionsnummer">II</span>
+    <span>Chock, psykologisk paralys</span>
+  </div>
+  <div class="reaktionsruta fragment" data-fragment-index="2">
+    <span class="reaktionsnummer">III</span>
+    <span>Förvirring, hjälplöshet, inaktivitet</span>
+  </div>
+  <div class="reaktionsruta fragment" data-fragment-index="3">
+    <span class="reaktionsnummer">IV</span>
+    <span>Rationella, gör realistiska bedömningar, balanserade, tar ledning</span>
+  </div>
+</div>
+#+END_EXPORT
+*  Acceptans och reaktionsmönster
+
+#+begin_export html
+<style>
+  .reveal table.accept {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 6px;
+    font-size: 0.65em;
+  }
+  .reveal table.accept th.head {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 0.5em;
+    border-radius: 6px;
+    font-size: 1.1em;
+  }
+  .reveal table.accept td {
+    text-align: center;
+    vertical-align: top;
+    padding: 0.7em 0.4em;
+    color: #fff;
+    border-radius: 6px;
+  }
+  .reveal table.accept td b {
+    display: block;
+    margin-top: 0.4em;
+    font-size: 1.1em;
+    letter-spacing: 0.03em;
+  }
+  .accept .flee   { background: #5b8def; }
+  .accept .hero   { background: #3aa57a; }
+  .accept .helper { background: #2f9eb3; }
+  .accept .wait   { background: #c9a227; }
+  .accept .frozen { background: #8e6bd8; }
+  .accept .panic  { background: #e0623b; }
+</style>
+
+<table class="accept">
+  <colgroup>
+    <col span="6">
+  </colgroup>
+  <thead>
+    <tr><th class="head" colspan="6">Acceptans</th></tr>
+  </thead>
+  <tbody>
+    <tr class="fragment">
+      <td class="flee">Förflyttar sig från hotet<b>FLYENDE</b></td>
+      <td class="hero">Attackerar hotet<b>HJÄLTE</b></td>
+      <td class="helper">Varnar/instruerar andra<b>HJÄLPARE</b></td>
+      <td class="wait">Väntar på andras initativ<b>PASSIV</b></td>
+      <td class="frozen">Paralyserad<b>KLAPPKASS</b></td>
+      <td class="panic">Panik<b>KLAPPKASS</b></td>
+    </tr>
+  </tbody>
+</table>
+#+end_export
+* Panik
+[[./bilder/panik.png]]
+
+** Panikmyten
+#+begin_kolumner
+#+begin_kolumn
+- Ytterst ovanligt
+- Främst i situationer där dödsångest och instängdhet samverkar
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/titanic-galler.png]]
+#+end_kolumn
+#+end_kolumner
+* Var tar folk vägen...
+#+ATTR_REVEAL: :frag (appear)
+- Man söker efter "sin" grupp
+- Familjen går först
+- Ägodelar
+- Söker sig till "säker" plats
+* Barn
+[[./bilder/barn.png]]
+* När är faran över?
+[[./bilder/katt.png]]
+
+* När är faran över?
+:PROPERTIES:
+:END:
+
+#+begin_export html
+<style>
+  .reveal table.crisis {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 4px;
+    font-size: 0.7em;
+  }
+  .reveal table.crisis col.label { width: 16%; }
+  .reveal table.crisis th {
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .reveal table.crisis td {
+    text-align: center;
+    padding: 0.5em 0.3em;
+    color: #fff;
+    border-radius: 6px;
+  }
+  .crisis .pre    { background: #5b8def; }
+  .crisis .aware  { background: #8e6bd8; }
+  .crisis .during { background: #e0623b; }
+  .crisis .stop   { background: #c9a227; }
+  .crisis .post   { background: #3aa57a; }
+</style>
+
+<table class="crisis">
+  <colgroup>
+    <col class="label">
+    <col span="10">
+  </colgroup>
+  <tbody>
+    <tr class="fragment">
+      <th>Faktisk (A)</th>
+      <td colspan="2" class="pre">Före</td>
+      <td colspan="5" class="during">Under</td>
+      <td colspan="3" class="post">Efter</td>
+    </tr>
+    <tr class="fragment">
+      <th>Upplevd (B)</th>
+      <td colspan="5" class="pre">Före</td>
+      <td colspan="3" class="during">Under</td>
+      <td colspan="2" class="post">Efter</td>
+    </tr>
+    <tr class="fragment">
+      <th>Kombinerad (A+B)</th>
+      <td colspan="2" class="pre">Före</td>
+      <td colspan="2" class="aware">Medvetenhet</td>
+      <td colspan="3" class="during">Under</td>
+      <td colspan="1" class="stop">Stopp</td>
+      <td colspan="2" class="post">Efter</td>
+    </tr>
+  </tbody>
+</table>
+#+end_export
+
+* Efter-fasen
+*Starka upplevelser*
+
+/"Roligt att vara med men vill inte göra om det"/
+
+/"..man blir mer inbunden..grubblande..introvert, sluten och tystare"/
+
+/"När jag kom hem och min fru frågade hur jag mådde, då bröt jag ihop fullständigt"/
+
+** Efter-fasen
+#+ATTR_REVEAL: :frag (appear)
+- Starka känslor - handlingsförlamning
+- Sorg
+- Större medvetenhet
+- Grundtrygghet
+- Mer realistisk självbild
+
+** PTSR - Post Traumatic Stress Reaction
+#+ATTR_REVEAL: :frag (appear)
+- Återkommande minnen
+- Mardrömmar
+- Dåligt samvete
+- Irritation - starka känsloyttringar
+- Självförebråelser
+- Situationsbunden ängslan
+- Muskelspänningar
+
+* Stöd
+#+ATTR_REVEAL: :frag (appear)
+- Debriefing?
+- Avlastande samtal?
+
+* Kamratstöd
+#+ATTR_REVEAL: :frag (appear)
+- Aktivt lyssnande
+- "Skriva av sig"
+- Trygghet
+
+* Instruktioner :noexport:
+Den här rubriken exporteras inte. Ta bort den när du är nöjd.
+
+** Kommandon
+- SPC m S : exportera och öppna presentationen
+- SPC m P : exportera, git commit och push
+- M-x kslides-ny-presentation : skapa en ny presentation
+
+** Titelsidan (rader överst)
+- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
+- #+KURSKOD: och #+KURS: visas i rutan Kurs längst ned på titelsidan
+- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
+- #+TITELFARG: bakgrundsfärg (standard är gult, #FAE04B)
+- #+LOGGA: ../bilder/logga.png
+- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
+
+** Slidetyper
+Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
+avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
+Typen uppgift ger grå bakgrund.
+
+** Bilder och media
+- Bild: [[file:../bilder/namn.jpg]]
+- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
+- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
+- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
+
+** Publicera
+Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.

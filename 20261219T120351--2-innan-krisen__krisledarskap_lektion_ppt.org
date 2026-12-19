@@ -1,0 +1,447 @@
+#+TITLE: Innan krisen
+#+SUBTITLE: Förberedelser och procedurer
+#+AUTHOR: Kim Alfredsson
+#+DATE: 2026-12-19
+#+OVERRUBRIK: Lektion 2
+#+DOKTYP: Presentation
+#+KURSKOD: 
+#+KURS: 
+#+FAKTA: Plats=
+#+TITELFARG: 
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+
+* Dagens lärandemål
+:PROPERTIES:
+:TYP:      larandemal
+:END:
+* Kris
+Vad menas med kris?
+* Krishantering - Trefasmodellen
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+1. Före krisen
+2. Under krisen
+3. Efter krisen
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/sally-albatross-1.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+* Före krisen
+#+ATTR_REVEAL: :frag (appear)
+
+1. Prevention
+2. Förberedelser
+
+#+begin_notes
+#+end_notes
+
+* Före krisen - Prevention
+** Konstruktion - Riskhantering
+
+#+begin_kolumner
+#+begin_kolumn
+[[./bilder/ritning.jpg]]
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/konstruktion.jpg]]
+#+end_kolumn
+#+end_kolumner
+** Standarder
+
+[[./bilder/iec.jpg]]
+
+* Före krisen - Prevention
+** Prevention - Underhållssystem
+[[./bilder/galley-ducts.jpg]]
+#+begin_notes
+#+end_notes
+** Prevention - Procedurer
+[[./bilder/procedure.png]]
+** Prevention - Utbildning
+[[./bilder/utb.jpg]]
+** Prevention - SAM
+[[./bilder/sam.jpg]]
+** Prevention - SAM
+#+begin_kolumner
+#+begin_kolumn
+#+begin_utdrag
+"En organisation som i normalläget präglas av medinflytande och tillit, med engagerade ledare (rel. till säkerhet) klarar en kris markant bättre än en som präglas av "höga piedestaler"
+#+end_utdrag
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/authority-distance.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+/Authority-distance/
+
+* Före krisen - Förberedelser
+#+ATTR_REVEAL: :frag (appear)
+- Nödorganisation
+- Nödplaner
+- Checklistor
+- Övningar
+- Individuell förberedelse
+
+* Nödrutiner - Organisation
+#+begin_kolumner
+#+begin_kolumn
+*1. För-fasen*
+
+- Indikation - > bekräftelse
+- "Kodade" larm
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/fire-alarm.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+#+REVEAL: split
+
+#+begin_kolumner
+#+begin_kolumn
+*2. Utrymningsfasen*
+
+- Samlingsstationer
+- Generalalarm
+- Utrymning
+- Crowd Control
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/assembly-station.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+#+REVEAL: split
+
+#+begin_kolumner
+#+begin_kolumn
+*3. Förberedelser för övergivande*
+
+- Övergivandelarm
+- Besättningen till samlingsstationer
+- Crowd Control
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/assembly-station.jpg]]
+#+end_kolumn
+#+end_kolumner
+
+#+REVEAL: split
+
+#+begin_kolumner
+#+begin_kolumn
+*4. Övergivande*
+
+- Till livbåtarna
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/lifeboat.jpg]]
+#+end_kolumn
+#+end_kolumner
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/emergency-plan.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Mönstringslista
+#+end_kalla
+* Mönstringslista
+[[./bilder/muster-list-cargo.jpg]]
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/muster-list.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Mönstringslista
+#+end_kalla
+
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/emergency-plan.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Mönstringslista
+#+end_kalla
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/larmkoder.png
+:reveal_background_size: contain
+:END:
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/muster-list.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Mönstringslista
+#+end_kalla
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/emergency-group.png
+:reveal_background_size: contain
+:END:
+* Förberedelser - Musterlist
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/emergency-group-2.png
+:reveal_background_size: contain
+:END:
+
+* Förberedelser - Konstruktion
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/evacuation-plan.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Evakueringsplan
+#+end_kalla
+
+* Förberedelser - Konstruktion
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/evacuation-plan-2.png
+:reveal_background_size: contain
+:END:
+#+begin_kalla
+Evakueringsplan
+#+end_kalla
+* Nödplaner
+#+begin_kolumner
+#+begin_kolumn
+#+begin_utdrag
+[[./bilder/fcm-1.png]]
+#+end_utdrag
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/fcm-2.png]]
+#+end_kolumn
+#+end_kolumner
+* Övningar
+[[./bilder/övning.jpg]]
+** Varför övar vi?
+#+ATTR_REVEAL: :frag (appear)
+- Pröva utrustning
+- Pröva rutiner
+- Individ -> grupp
+- Ökar den mentala beredskapen
+** Hur övar vi?
+#+begin_stor
+/"Drills shall, as far as practicable, be conducted as if there were an actual emergency."/
+#+end_stor
+** Övningar
+#+begin_fraga
+Vad innebär en effektiv övning?
+#+end_fraga
+#+begin_fraga
+Hur skapar och håller jag en *bra* övning?
+#+end_fraga
+#+begin_fraga
+Vilka begränsningar kan ni identifiera?
+#+end_fraga
+
+** Övningsplanering
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/övningsplan-1.png
+:reveal_background_size: contain
+:END:
+
+** Övningsplanering
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/övningsplan-2.png
+:reveal_background_size: contain
+:END:
+
+** 1. Syfte, mål och krav
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+- Vad ska vi öva?
+- Varför?
+- Hur vet vi att övningen var effektiv?
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/övningsplan-3.png]]
+#+end_kolumn
+#+end_kolumner
+** 2. Planering
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+- Vad behöver jag?
+- Vem ska vara med?
+- Genomförande
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/övningsplan-5.png]]
+#+end_kolumn
+#+end_kolumner
+
+** 3. Debrief - "Lessons Learned" - Reflexion
+#+begin_kolumner
+#+begin_kolumn
+#+ATTR_REVEAL: :frag (appear)
+- Nådde vi målen?
+- Vad lärde vi oss?
+- Behöver något förändras?
+- Övningens genomförande?
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/övningsplan-5.png]]
+#+end_kolumn
+#+end_kolumner
+
+** Övningsplanering - planering
+:PROPERTIES:
+:TYP:      bild
+:REVEAL_BACKGROUND: bilder/övningsplan-6.png
+:reveal_background_size: contain
+:END:
+*
+* Före krisen - Förberedelser
+#+ATTR_REVEAL: :frag (fade-out fade-out fade-out fade-out none)
+- Nödorganisation
+- Nödplaner
+- Checklistor
+- Övningar
+- Individuell förberedelse
+* Under hela krisen ska krisledaren:
+#+ATTR_REVEAL: :frag (appear)
+- Delegera till rätt person vid rätt tidpunkt
+- Hålla koll på stressnivåer (egna och andras)
+- Ge stöd och uppmuntran
+- Genomföra briefingar - closed loop
+- Fokus på de viktiga uppgifterna
+- Tiden - realistiska ramar - beslutstider
+- Visa ett effektivt ledarskap som inte ifrågasätts
+- Inspirera personal att göra sitt yttersta
+* Krisledaren i verkligheten
+#+ATTR_REVEAL: :frag (appear)
+- förmår ej ha översikt - tappar tidsuppfattningen
+- operativa - tappar överblicken
+- tänker på det som hänt instället för framåt
+- slutar delegera
+- söker ej aktivt information - tar emot passivt
+- komplexa och otydliga order
+
+
+
+ #+begin_kalla
+ Larsson m.fl. (2006) /Ledarskapsteoretiska reflektioner/
+ #+end_kalla
+* Våran roll ombord..
+[[./bilder/crew-cale.jpeg]]
+* Krisledarskap... Klarar jag rollen?
+#+ATTR_REVEAL: :frag (appear)
+- Lära sig leda bättre i kris?
+- Förutsättningar
+- Tidigare erfarenheter
+* Individuella egenskaper
+#+ATTR_REVEAL: :frag (appear)
+- Intellektuell kapacitet
+- Genetiska faktorer
+- Tidig utveckling
+- Stresstålighet
+- Vilja att leda
+- Vana - erfarenhet
+
+* Vad menar Gerry?
+#+ATTR_REVEAL: :frag (appear)
+- Egenskaper spelar stor roll - Viljan att leda
+- Stresstålighet kan stärkas och övas
+- Tidigare erfarenhet centralt
+- Reflexion
+- Mentorer
+- Mental träning
+
+
+
+#+begin_kalla
+ Larsson, G. (2018) /Ledarskap under stress/
+ #+end_kalla
+* Viljan att leda
+#+begin_kolumner
+#+begin_kolumn
+...
+#+end_kolumn
+#+begin_kolumn
+[[./bilder/machiavelli.jpg]]
+#+end_kolumn
+#+end_kolumner
+* Vana - erfarenhet
+- Hur skaffar jag den?
+* Stresstålighet
+#+ATTR_REVEAL: :frag (appear)
+- Järntemplet - Stensörundan...
+- Meditation/avslappningsträning/
+- Öka stresströskeln - utsätt dig för stress
+- "Spela filmen"
+
+
+#+begin_kalla
+ Larsson, G. (2018) /Ledarskap under stress/
+ #+end_kalla
+* Ansvar
+:PROPERTIES:
+:TYP:      uppgift
+:END:
+#+begin_fraga
+Är jag beredd att bära ansvaret?
+#+end_fraga
+#+begin_fraga
+Vad kan jag påbörja idag för att bli?
+#+end_fraga
+
+* Sammanfattning
+
+*Pre-crisis*
+
+- Riskhantering
+- Förberedelser
+- En del är serverat
+- En del är upp till oss
+* Instruktioner :noexport:
+Den här rubriken exporteras inte. Ta bort den när du är nöjd.
+
+** Kommandon
+- SPC m S : exportera och öppna presentationen
+- SPC m P : exportera, git commit och push
+- M-x kslides-ny-presentation : skapa en ny presentation
+
+** Titelsidan (rader överst)
+- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
+- #+KURSKOD: och #+KURS: visas i rutan Kurs längst ned på titelsidan
+- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
+- #+TITELFARG: bakgrundsfärg (standard är gult, #FAE04B)
+- #+LOGGA: ../bilder/logga.png
+- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
+
+** Slidetyper
+Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
+avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
+Typen uppgift ger grå bakgrund.
+
+** Bilder och media
+- Bild: [[file:../bilder/namn.jpg]]
+- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
+- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
+- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
+
+** Publicera
+Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.
