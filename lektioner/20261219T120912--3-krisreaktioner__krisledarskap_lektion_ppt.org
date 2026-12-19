@@ -25,11 +25,11 @@
 3. Efter krisen
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/sally-2.jpg]]
+[[../bilder/sally-2.jpg]]
 #+end_kolumn
 #+end_kolumner
 * Stress och krisreaktioner
-[[./bilder/stress-1.png]]
+[[../bilder/stress-1.png]]
 * Stress
 #+ATTR_REVEAL: :frag (appear)
 - Kronisk stress
@@ -47,7 +47,7 @@ Yttre "objektiva" verkligheten vs den inre "subjektiva"
 #+REVEAL_HTML: <style>.reveal .sm{width:78%;margin:auto;text-align:center;font-size:.57em;color:#202526}.sm .sm-box{border:2px solid #87877f;border-radius:.55em;background:#eeece4;padding:.28em;color:#202526}.sm .sm-on{border:3px solid #40736b;background:#daf0e9}.sm .sm-title{font-weight:700}.sm .sm-detail{border-top:1px solid #a5ada6;margin-top:.25em;padding:.35em}.sm .sm-cols{display:grid;grid-template-columns:1fr 1fr;gap:1em;text-align:left}.sm .sm-line{height:.52em;width:2px;margin:auto;background:#87877f}</style>
 #+REVEAL_HTML: <div class="sm"><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Effekt</div></div></div>
 ** Stressor
-[[./bilder/hagar-stressor.gif]]
+[[../bilder/hagar-stressor.gif]]
 ** Tolkning/uppfattning
 #+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Tolkning/uppfattning</div><div class="sm-detail">Är det hotfullt?<br>Vad kan jag göra?</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Effekt</div></div></div>
 ** Bemästring/hantering
@@ -71,7 +71,7 @@ Skriv ner två punkter: hur hanterar jag stress
 #+REVEAL_HTML: <div class="sm"><div class="sm-box"><div class="sm-title">Stressor</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Tolkning/uppfattning</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box"><div class="sm-title">Bemästring/hantering</div></div><div class="sm-line" aria-hidden="true"></div><div class="sm-box sm-on" aria-current="step"><div class="sm-title">Effekt</div><div class="sm-detail">Somatisk · Psykologisk · Social/funktionsmässig<br>På kort och lång sikt</div></div></div>
 
 * Arousal
-[[./bilder/brandman.png]]
+[[../bilder/brandman.png]]
 
 * Vad händer i kroppen?
 #+ATTR_REVEAL: :frag (appear)
@@ -116,9 +116,9 @@ Skriv ner två punkter: hur hanterar jag stress
 - Förmågan att ta beslut...
 
 * RAST
-[[./bilder/rast.jpg]]
+[[../bilder/rast.jpg]]
 * Passagerarna
-[[./bilder/passagerare-kryssning.png]]
+[[../bilder/passagerare-kryssning.png]]
 * Krisfaser
 :PROPERTIES:
 :END:
@@ -403,7 +403,7 @@ Skriv ner två punkter: hur hanterar jag stress
 </table>
 #+end_export
 * Panik
-[[./bilder/panik.png]]
+[[../bilder/panik.png]]
 
 ** Panikmyten
 #+begin_kolumner
@@ -412,7 +412,7 @@ Skriv ner två punkter: hur hanterar jag stress
 - Främst i situationer där dödsångest och instängdhet samverkar
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/titanic-galler.png]]
+[[../bilder/titanic-galler.png]]
 #+end_kolumn
 #+end_kolumner
 * Var tar folk vägen...
@@ -422,9 +422,9 @@ Skriv ner två punkter: hur hanterar jag stress
 - Ägodelar
 - Söker sig till "säker" plats
 * Barn
-[[./bilder/barn.png]]
+[[../bilder/barn.png]]
 * När är faran över?
-[[./bilder/katt.png]]
+[[../bilder/katt.png]]
 
 * När är faran över?
 :PROPERTIES:

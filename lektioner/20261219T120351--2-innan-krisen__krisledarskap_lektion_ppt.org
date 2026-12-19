@@ -26,7 +26,7 @@ Vad menas med kris?
 3. Efter krisen
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/sally-albatross-1.jpg]]
+[[../bilder/sally-albatross-1.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -44,27 +44,27 @@ Vad menas med kris?
 
 #+begin_kolumner
 #+begin_kolumn
-[[./bilder/ritning.jpg]]
+[[../bilder/ritning.jpg]]
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/konstruktion.jpg]]
+[[../bilder/konstruktion.jpg]]
 #+end_kolumn
 #+end_kolumner
 ** Standarder
 
-[[./bilder/iec.jpg]]
+[[../bilder/iec.jpg]]
 
 * Före krisen - Prevention
 ** Prevention - Underhållssystem
-[[./bilder/galley-ducts.jpg]]
+[[../bilder/galley-ducts.jpg]]
 #+begin_notes
 #+end_notes
 ** Prevention - Procedurer
-[[./bilder/procedure.png]]
+[[../bilder/procedure.png]]
 ** Prevention - Utbildning
-[[./bilder/utb.jpg]]
+[[../bilder/utb.jpg]]
 ** Prevention - SAM
-[[./bilder/sam.jpg]]
+[[../bilder/sam.jpg]]
 ** Prevention - SAM
 #+begin_kolumner
 #+begin_kolumn
@@ -73,7 +73,7 @@ Vad menas med kris?
 #+end_utdrag
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/authority-distance.jpg]]
+[[../bilder/authority-distance.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -96,7 +96,7 @@ Vad menas med kris?
 - "Kodade" larm
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/fire-alarm.jpg]]
+[[../bilder/fire-alarm.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -112,7 +112,7 @@ Vad menas med kris?
 - Crowd Control
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/assembly-station.jpg]]
+[[../bilder/assembly-station.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -127,7 +127,7 @@ Vad menas med kris?
 - Crowd Control
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/assembly-station.jpg]]
+[[../bilder/assembly-station.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -140,7 +140,7 @@ Vad menas med kris?
 - Till livbåtarna
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/lifeboat.jpg]]
+[[../bilder/lifeboat.jpg]]
 #+end_kolumn
 #+end_kolumner
 * Förberedelser - Musterlist
@@ -153,7 +153,7 @@ Vad menas med kris?
 Mönstringslista
 #+end_kalla
 * Mönstringslista
-[[./bilder/muster-list-cargo.jpg]]
+[[../bilder/muster-list-cargo.jpg]]
 * Förberedelser - Musterlist
 :PROPERTIES:
 :TYP:      bild
@@ -224,15 +224,15 @@ Evakueringsplan
 #+begin_kolumner
 #+begin_kolumn
 #+begin_utdrag
-[[./bilder/fcm-1.png]]
+[[../bilder/fcm-1.png]]
 #+end_utdrag
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/fcm-2.png]]
+[[../bilder/fcm-2.png]]
 #+end_kolumn
 #+end_kolumner
 * Övningar
-[[./bilder/övning.jpg]]
+[[../bilder/övning.jpg]]
 ** Varför övar vi?
 #+ATTR_REVEAL: :frag (appear)
 - Pröva utrustning
@@ -257,14 +257,14 @@ Vilka begränsningar kan ni identifiera?
 ** Övningsplanering
 :PROPERTIES:
 :TYP:      bild
-:REVEAL_BACKGROUND: bilder/övningsplan-1.png
+:REVEAL_BACKGROUND: ../bilder/övningsplan-1.png
 :reveal_background_size: contain
 :END:
 
 ** Övningsplanering
 :PROPERTIES:
 :TYP:      bild
-:REVEAL_BACKGROUND: bilder/övningsplan-2.png
+:REVEAL_BACKGROUND: ../bilder/övningsplan-2.png
 :reveal_background_size: contain
 :END:
 
@@ -277,7 +277,7 @@ Vilka begränsningar kan ni identifiera?
 - Hur vet vi att övningen var effektiv?
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/övningsplan-3.png]]
+[[../bilder/övningsplan-3.png]]
 #+end_kolumn
 #+end_kolumner
 ** 2. Planering
@@ -289,7 +289,7 @@ Vilka begränsningar kan ni identifiera?
 - Genomförande
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/övningsplan-5.png]]
+[[../bilder/övningsplan-5.png]]
 #+end_kolumn
 #+end_kolumner
 
@@ -303,14 +303,14 @@ Vilka begränsningar kan ni identifiera?
 - Övningens genomförande?
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/övningsplan-5.png]]
+[[../bilder/övningsplan-5.png]]
 #+end_kolumn
 #+end_kolumner
 
 ** Övningsplanering - planering
 :PROPERTIES:
 :TYP:      bild
-:REVEAL_BACKGROUND: bilder/övningsplan-6.png
+:REVEAL_BACKGROUND: ../bilder/övningsplan-6.png
 :reveal_background_size: contain
 :END:
 *
@@ -346,7 +346,7 @@ Vilka begränsningar kan ni identifiera?
  Larsson m.fl. (2006) /Ledarskapsteoretiska reflektioner/
  #+end_kalla
 * Våran roll ombord..
-[[./bilder/crew-cale.jpeg]]
+[[../bilder/crew-cale.jpeg]]
 * Krisledarskap... Klarar jag rollen?
 #+ATTR_REVEAL: :frag (appear)
 - Lära sig leda bättre i kris?
@@ -381,7 +381,7 @@ Vilka begränsningar kan ni identifiera?
 ...
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/machiavelli.jpg]]
+[[../bilder/machiavelli.jpg]]
 #+end_kolumn
 #+end_kolumner
 * Vana - erfarenhet
@@ -416,32 +416,3 @@ Vad kan jag påbörja idag för att bli?
 - Förberedelser
 - En del är serverat
 - En del är upp till oss
-* Instruktioner :noexport:
-Den här rubriken exporteras inte. Ta bort den när du är nöjd.
-
-** Kommandon
-- SPC m S : exportera och öppna presentationen
-- SPC m P : exportera, git commit och push
-- M-x kslides-ny-presentation : skapa en ny presentation
-
-** Titelsidan (rader överst)
-- #+OVERRUBRIK: liten rad över titeln, t.ex. Lektion 3 · Föreläsning
-- #+KURSKOD: och #+KURS: visas i rutan Kurs längst ned på titelsidan
-- #+FAKTA: Etikett=Värde (kan upprepas, blir extra ruta längst ned)
-- #+TITELFARG: bakgrundsfärg (standard är gult, #FAE04B)
-- #+LOGGA: ../bilder/logga.png
-- #+TANGENTLOGG: ja (visar tangenttryck under föreläsningen)
-
-** Slidetyper
-Lägg en :PROPERTIES:-låda under rubriken med :TYP: och ett av värdena
-avsnitt, fraga, uppgift, bild, lastext, tabell, kolumner eller larandemal.
-Typen uppgift ger grå bakgrund.
-
-** Bilder och media
-- Bild: [[file:../bilder/namn.jpg]]
-- Helbild: :REVEAL_BACKGROUND: ../bilder/namn.jpg och :REVEAL_BACKGROUND_SIZE: cover
-- Text bredvid bild: <div class="kolumner"> med två <div class="kolumn"> i ett export html-block
-- Talarnoteringar: #+begin_notes ... #+end_notes (tryck S i presentationen)
-
-** Publicera
-Exportera med SPC m S, kör sedan ./publicera.sh i repots rot.

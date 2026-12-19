@@ -12,7 +12,7 @@
 #+OPTIONS: toc:nil num:nil
 
 * Varför
-[[./bilder/pax.jpg]]
+[[../bilder/pax.jpg]]
 
 * Ocenaos
 #+begin_export html
@@ -35,10 +35,10 @@ Tid: 10 min.
 * IMO - ISM
 #+begin_kolumner
 #+begin_kolumn
-[[./bilder/herald-of-free-enterprise.jpg]]
+[[../bilder/herald-of-free-enterprise.jpg]]
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/scandinavian-star.jpg]]
+[[../bilder/scandinavian-star.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -58,34 +58,34 @@ Tid: 10 min.
 * Krisledarskap
 
 
-[[./bilder/estonia.jpg]]
+[[../bilder/estonia.jpg]]
 
 * Nu då?
 #+begin_kolumner
 #+begin_kolumn
-[[./bilder/sewol̈́.jpg]]
+[[../bilder/sewol̈́.jpg]]
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/norman-atlantic.jpg]]
+[[../bilder/norman-atlantic.jpg]]
 #+end_kolumn
 #+end_kolumner
 
 * \nbsp
 #+begin_kolumner
 #+begin_kolumn
-[[./bilder/yankee-harbor.png]]
+[[../bilder/yankee-harbor.png]]
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/repor-skrov.png]]
+[[../bilder/repor-skrov.png]]
 #+end_kolumn
 #+end_kolumner
 * Vad har förändrats?
 #+begin_kolumner
 #+begin_kolumn
-[[./bilder/titanic.jpg]]
+[[../bilder/titanic.jpg]]
 #+end_kolumn
 #+begin_kolumn
-[[./bilder/concordia-kapsejsad.jpg]]
+[[../bilder/concordia-kapsejsad.jpg]]
 #+end_kolumn
 #+end_kolumner
 
@@ -119,7 +119,7 @@ Tid: 10 min.
 :END:
 Vilka regler specifika för passagerarfartyg känner ni till?
 * SOLAS ch. III - Section II
-[[./bilder/sektion-2.png]]
+[[../bilder/sektion-2.png]]
 * Konstruktionskrav etc... SOLAS II-2
 - Evakueringsanalys
 - LSA

@@ -1,0 +1,386 @@
+/* =====================================================================
+   kursstil.css — reveal.js-tema för kursstilen.
+   Samma typsnitt, färger och raster som kursdokumenten (profil Raster).
+   Läggs ovanpå temat "white". Bildformat 1280 × 720 (16:9).
+
+   Läsbarhet:
+   - Brödtext 32 px vid 1280 px bredd (ca 2,5 % av bildhöjden), rubrik 48 px.
+   - Vänsterställd text, radlängd högst ca 60 tecken, radavstånd 1,3.
+   - Rubriker i gemener (inte versaler), halvfet vikt.
+   - Svart på vitt; rött bara för etiketter och markeringar.
+   ===================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+
+:root {
+  /* Kursstilens färger (raster-profilen) */
+  --ks-text: #000000;
+  --ks-accent: #C8102E;
+  --ks-dampad: #595959;
+  --ks-linje: #BFBFBF;
+  --ks-yta: #F5F5F5;
+  --ks-markera: #FFF1A8;
+  --ks-titel-bakgrund: #FFFFFF;   /* t.ex. #FAE04B för gul titelsida */
+
+  --ks-sans: "IBM Plex Sans", "DejaVu Sans", Arial, sans-serif;
+  --ks-mono: "IBM Plex Mono", "DejaVu Sans Mono", monospace;
+
+  /* Mått i bildens koordinater (1280 × 720) */
+  --ks-kant: 64px;          /* vänster/höger marginal */
+  --ks-topp: 40px;          /* avstånd till sidhuvud */
+  --ks-etikett: 15px;       /* sidhuvud och etiketter */
+
+  /* reveal.js-variabler */
+  --r-background-color: #FFFFFF;
+  --r-main-font: var(--ks-sans);
+  --r-main-font-size: 32px;
+  --r-main-color: var(--ks-text);
+  --r-block-margin: 0.7em;
+  --r-heading-margin: 0 0 0.6em 0;
+  --r-heading-font: var(--ks-sans);
+  --r-heading-color: var(--ks-text);
+  --r-heading-line-height: 1.15;
+  --r-heading-letter-spacing: -0.005em;
+  --r-heading-text-transform: none;
+  --r-heading-text-shadow: none;
+  --r-heading-font-weight: 700;
+  --r-heading1-size: 2.1em;
+  --r-heading2-size: 1.5em;
+  --r-heading3-size: 1.5em;
+  --r-heading4-size: 1.5em;
+  --r-code-font: var(--ks-mono);
+  --r-link-color: var(--ks-text);
+  --r-link-color-dark: var(--ks-text);
+  --r-link-color-hover: var(--ks-accent);
+  --r-selection-background-color: #F6C9D0;
+  --r-selection-color: #000000;
+}
+
+/* ---------------------------------------------------------------------
+   Grund
+   --------------------------------------------------------------------- */
+
+.reveal { font-family: var(--ks-sans); font-weight: 400; color: var(--ks-text); }
+.reveal .slides { text-align: left; }
+
+.reveal .slides section {
+  box-sizing: border-box;
+  height: 100%;
+  padding: calc(var(--ks-topp) + 36px) var(--ks-kant) 48px var(--ks-kant);
+  line-height: 1.3;
+}
+/* Vertikala staplar: själva stapeln ska inte ha egen marginal */
+.reveal .slides section.stack { padding: 0; }
+
+.reveal p { margin: 0 0 0.7em 0; max-width: 60ch; }
+.reveal strong, .reveal b { font-weight: 600; }
+.reveal em, .reveal i { font-style: italic; }
+.reveal a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+.reveal small, .reveal .liten { font-size: 0.7em; }
+
+/* Bildrubrik: tjock linje ovanför, som sektionerna i kursdokumenten */
+.reveal .slides section > h2,
+.reveal .slides section > h3,
+.reveal .slides section > h4,
+.reveal .slides section > h5 {
+  font-size: var(--r-heading2-size);
+  border-top: 3px solid var(--ks-text);
+  padding-top: 0.35em;
+  margin: 0 0 0.75em 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 { hyphens: manual; }
+.reveal .slides section h3:not(:first-child), .reveal .slides section h4:not(:first-child) { border-top: 0; }
+
+/* Mellanrubrik inne i en bild (lägre nivå än REVEAL_HLEVEL) */
+.reveal .slides section > div h3, .reveal .slides section > div h4,
+.reveal .slides section .outline-text-3 h4, .reveal .slides section .outline-4 > h5 {
+  font-size: 1em; border: 0; padding: 0; margin: 0.9em 0 0.3em 0;
+}
+
+/* ---------------------------------------------------------------------
+   Sidhuvud (kurs till vänster, lektion till höger) och sidnummer
+   --------------------------------------------------------------------- */
+
+.reveal .slide-header {
+  position: absolute;
+  top: var(--ks-topp);
+  left: var(--ks-kant);
+  right: var(--ks-kant);
+  display: flex;
+  justify-content: space-between;
+  gap: 2em;
+  font-size: var(--ks-etikett);
+  line-height: 1.2;
+  color: var(--ks-dampad);
+}
+.reveal .slide-header .ks-kurs { font-weight: 700; color: var(--ks-text); }
+.reveal .slide-header .ks-kod { color: var(--ks-accent); font-weight: 700; margin-right: 0.6em; }
+
+.reveal .slide-number {
+  background: transparent;
+  color: var(--ks-dampad);
+  font-family: var(--ks-sans);
+  font-size: 15px;
+  font-weight: 700;
+  right: 24px;
+  bottom: 18px;
+}
+.reveal .slide-number a { text-decoration: none; color: inherit; }
+.reveal .progress { color: var(--ks-accent); height: 4px; }
+.reveal .controls { color: var(--ks-text); }
+
+/* ---------------------------------------------------------------------
+   Listor: tankstreck som i kursdokumenten
+   --------------------------------------------------------------------- */
+
+.reveal ul, .reveal ol { display: block; margin: 0 0 0.7em 0; padding: 0; max-width: 60ch; }
+.reveal ul { list-style: none; }
+.reveal ul > li { position: relative; padding-left: 1.1em; }
+.reveal ul > li::before { content: "–"; position: absolute; left: 0; color: var(--ks-text); }
+.reveal ol { margin-left: 1.3em; }
+.reveal ol > li::marker { font-weight: 600; }
+.reveal li { margin: 0 0 0.35em 0; }
+.reveal li > ul, .reveal li > ol { margin: 0.3em 0 0.2em 0; font-size: 0.9em; }
+.reveal dl dt { font-weight: 600; }
+.reveal dl dd { margin: 0 0 0.5em 0; }
+
+/* ---------------------------------------------------------------------
+   Tabeller: linjer som i kursdokumenten
+   --------------------------------------------------------------------- */
+
+.reveal table { border-collapse: collapse; margin: 0 0 0.8em 0; font-size: 0.72em; width: 100%; }
+.reveal table th, .reveal table td {
+  text-align: left; vertical-align: top; padding: 0.35em 0.7em 0.35em 0;
+  border: 0; border-bottom: 1px solid var(--ks-linje);
+}
+.reveal table thead th { font-weight: 700; border-bottom: 2px solid var(--ks-text); }
+.reveal table caption { caption-side: bottom; text-align: left; font-size: 0.8em; color: var(--ks-dampad); padding-top: 0.4em; }
+
+/* ---------------------------------------------------------------------
+   Kod och citat
+   --------------------------------------------------------------------- */
+
+.reveal code { font-family: var(--ks-mono); font-size: 0.9em; }
+.reveal pre { width: 100%; box-shadow: none; font-size: 0.55em; margin: 0 0 0.8em 0; }
+.reveal pre code { background: var(--ks-yta); padding: 0.8em 1em; max-height: 420px; }
+
+.reveal blockquote {
+  width: auto; max-width: 52ch; margin: 0 0 0.8em 0; padding: 0.1em 0 0.1em 0.9em;
+  background: none; box-shadow: none; font-style: normal;
+  border-left: 1px solid var(--ks-linje);
+}
+
+/* ---------------------------------------------------------------------
+   Bilder
+   --------------------------------------------------------------------- */
+
+.reveal img, .reveal video, .reveal iframe { max-width: 100%; max-height: 500px; margin: 0; border: 0; box-shadow: none; }
+.reveal figure { margin: 0; }
+.reveal figcaption, .reveal .figure p:not(:first-child) { font-size: 0.55em; color: var(--ks-dampad); margin-top: 0.4em; }
+
+/* ---------------------------------------------------------------------
+   Block (Org: #+begin_NAMN ... #+end_NAMN)
+   --------------------------------------------------------------------- */
+
+/* Etikett överst i ett block, t.ex. "Viktigt" */
+.reveal .ks-etk, .reveal .ruta > .titel, .reveal .viktigt::before, .reveal .komihag::before,
+.reveal .fraga::before, .reveal .uppgift::before {
+  display: block; font-size: var(--ks-etikett); font-weight: 700; line-height: 1.2;
+  color: var(--ks-dampad); margin-bottom: 0.35em; font-style: normal;
+}
+
+/* Ruta: vänsterlinje */
+.reveal .ruta, .reveal .viktigt, .reveal .komihag {
+  border-left: 3px solid var(--ks-text); padding: 0.1em 0 0.1em 0.8em; margin: 0 0 0.8em 0; max-width: 56ch;
+}
+.reveal .viktigt { border-left-color: var(--ks-accent); }
+.reveal .viktigt::before { content: "Viktigt"; color: var(--ks-accent); }
+.reveal .komihag::before { content: "Kom ihåg"; }
+.reveal .ruta > p:last-child, .reveal .viktigt > p:last-child, .reveal .komihag > p:last-child { margin-bottom: 0; }
+
+/* Fråga till gruppen */
+.reveal .fraga {
+  border-left: 6px solid var(--ks-accent); padding: 0.1em 0 0.1em 0.8em; margin: 0 0 0.8em 0;
+  font-style: italic; max-width: 50ch;
+}
+.reveal .fraga::before { content: "Fråga"; color: var(--ks-accent); }
+.reveal .fraga p:last-child { margin-bottom: 0; }
+
+/* Uppgift som block */
+.reveal .uppgift { background: var(--ks-yta); padding: 0.7em 0.9em; margin: 0 0 0.8em 0; }
+.reveal .uppgift::before { content: "Uppgift"; color: var(--ks-accent); }
+
+/* Markera nyckelbegrepp */
+.reveal .markera, .reveal mark { background: var(--ks-markera); padding: 0 0.15em; }
+.reveal div.markera { display: inline-block; }
+
+/* Utdrag ur regeltext och källhänvisning */
+.reveal .utdrag { border-left: 1px solid var(--ks-linje); padding-left: 0.9em; font-size: 0.8em; max-width: 60ch; margin: 0 0 0.8em 0; }
+.reveal .kalla {
+  font-size: var(--ks-etikett); color: var(--ks-dampad); line-height: 1.3;
+  position: absolute; left: var(--ks-kant); right: var(--ks-kant); bottom: 22px;
+}
+.reveal .utdrag .kalla { position: static; margin-top: 0.5em; }
+.reveal .kalla p { margin: 0; max-width: none; }
+
+/* Kolumner: #+begin_kolumner med #+begin_kolumn inuti (2 eller 3) */
+.reveal .kolumner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; align-items: start; }
+.reveal .kolumner.tre { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reveal .kolumner.bred-vanster { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.reveal .kolumner.bred-hoger { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.reveal .kolumner.mitt { align-items: center; }
+.reveal .kolumn { min-width: 0; }
+.reveal .kolumn > :last-child { margin-bottom: 0; }
+.reveal .kolumner img { max-height: 470px; }
+
+/* Stort tal eller påstående */
+.reveal .stor { font-size: 2.2em; font-weight: 700; line-height: 1.05; margin: 0 0 0.3em 0; }
+.reveal .stor p { max-width: 22ch; }
+
+/* ---------------------------------------------------------------------
+   Bildtyper (Org: :TYP: på rubriken → class="ks-TYP")
+   --------------------------------------------------------------------- */
+
+/* Avsnitt: mellanbild med stor rubrik nere till vänster */
+.reveal .slides { counter-reset: ks-avsnitt; }
+.reveal .slides section.ks-avsnitt { counter-increment: ks-avsnitt; display: flex !important; flex-direction: column; justify-content: flex-end; padding-bottom: 96px; }
+.reveal .slides section.ks-avsnitt > h2,
+.reveal .slides section.ks-avsnitt > h3,
+.reveal .slides section.ks-avsnitt > h4 { font-size: 2.1em; margin-bottom: 0.3em; padding-right: 30%; }
+.reveal .slides section.ks-avsnitt > h2::before,
+.reveal .slides section.ks-avsnitt > h3::before,
+.reveal .slides section.ks-avsnitt > h4::before {
+  content: "Del " counter(ks-avsnitt); display: block; font-size: var(--ks-etikett);
+  letter-spacing: 0; color: var(--ks-accent); margin-bottom: 0.9em;
+}
+.reveal .slides section.ks-avsnitt p { color: var(--ks-dampad); }
+
+/* Lärandemål */
+.reveal ul.ks-mal { max-width: none; }
+.reveal ul.ks-mal > li { padding-left: 3.4em; margin-bottom: 0.45em; }
+.reveal ul.ks-mal > li::before { content: none; }
+.reveal ul.ks-mal .ks-id {
+  position: absolute; left: 0; top: 0.1em; font-family: var(--ks-mono); font-weight: 600; font-size: 0.8em;
+}
+.reveal .ks-larandemal .ks-ingress { color: var(--ks-dampad); }
+
+/* Uppgift som egen bild: tabell Etikett | Värde blir ett uppgiftskort */
+/* Grå yta sätts som data-background (#F5F5F5) av kursstil-reveal.el */
+.reveal .slides section.ks-uppgift > h2::before,
+.reveal .slides section.ks-uppgift > h3::before,
+.reveal .slides section.ks-uppgift > h4::before {
+  content: "Uppgift"; display: block; font-size: var(--ks-etikett); color: var(--ks-accent); margin-bottom: 0.5em;
+}
+.reveal .slides section.ks-uppgift table { font-size: 0.8em; width: auto; max-width: 100%; }
+.reveal .slides section.ks-uppgift table td { border-bottom: 1px solid var(--ks-linje); padding: 0.45em 1.2em 0.45em 0; }
+.reveal .slides section.ks-uppgift table td:first-child {
+  font-size: calc(var(--ks-etikett) * 1.2); font-weight: 700; color: var(--ks-dampad); white-space: nowrap; padding-top: 0.75em;
+}
+.reveal .slides section.ks-uppgift table thead { display: none; }
+.reveal .slides section.ks-uppgift li { margin-bottom: 0.6em; }
+
+/* Fråga som egen bild */
+.reveal .slides section.ks-fraga { display: flex !important; flex-direction: column; justify-content: center; }
+.reveal .slides section.ks-fraga > h2,
+.reveal .slides section.ks-fraga > h3,
+.reveal .slides section.ks-fraga > h4 {
+  border-top: 0; border-left: 8px solid var(--ks-accent); padding: 0.05em 0 0.05em 0.6em;
+  font-size: 1.9em; font-style: italic; font-weight: 600; max-width: 24ch;
+}
+
+/* Bild i helskärm: rubriken döljs (används med :REVEAL_BACKGROUND:) */
+.reveal .slides section.ks-bild > h2,
+.reveal .slides section.ks-bild > h3,
+.reveal .slides section.ks-bild > h4 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); border: 0; padding: 0; margin: 0; }
+.reveal .slides section.ks-bild .slide-header { display: none; }
+.reveal .slides section.ks-bild .kalla { color: #FFFFFF; text-shadow: 0 0 4px rgba(0,0,0,0.8); }
+
+/* Lång text, t.ex. ett fall eller en regeltext */
+.reveal .slides section.ks-lastext .ks-text,
+.reveal .slides section.ks-lastext > div:not(.slide-header):not(.kalla) {
+  font-size: 0.68em; line-height: 1.4; column-count: 2; column-gap: 48px; hyphens: auto;
+}
+.reveal .slides section.ks-lastext p { max-width: none; margin-bottom: 0.7em; }
+.reveal .slides section.ks-lastext .utdrag { font-size: inherit; max-width: none; border: 0; padding: 0; }
+.reveal .slides section.ks-lastext .kalla { column-span: all; }
+
+/* Tabell som egen bild: större text */
+.reveal .slides section.ks-tabell table { font-size: 0.62em; }
+
+/* Bildsida med två kolumner direkt på rubriken */
+.reveal .slides section.ks-kolumner > div:not(.slide-header) { column-count: 2; column-gap: 48px; }
+
+/* ---------------------------------------------------------------------
+   Titelsida
+   --------------------------------------------------------------------- */
+
+.reveal .slides section#sec-title-slide { padding: 0; }
+.reveal .ks-titelsida {
+  position: absolute; inset: 0;
+  padding: var(--ks-topp) var(--ks-kant) 56px var(--ks-kant);
+  display: grid; grid-template-rows: auto 1fr auto; box-sizing: border-box;
+}
+.reveal .ks-titelsida .ks-doktyp { font-size: var(--ks-etikett); font-weight: 700; color: var(--ks-accent); }
+.reveal .ks-titelsida .ks-doktyp .ks-kod { color: var(--ks-text); margin-left: 0.6em; }
+.reveal .ks-titelblock { align-self: end; padding-bottom: 36px; }
+.reveal .ks-titelblock .ks-overrubrik { font-size: 0.9em; color: var(--ks-dampad); margin: 0 0 0.3em 0; }
+.reveal .ks-titelblock h1 {
+  font-size: 2.3em; line-height: 1.05; margin: 0 0 0.25em 0; max-width: 18ch; letter-spacing: -0.015em;
+}
+.reveal .ks-titelblock .ks-undertitel { font-size: 1em; color: var(--ks-dampad); margin: 0; max-width: 40ch; }
+.reveal .ks-fakta {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px;
+  border-top: 1px solid var(--ks-text); padding-top: 14px; font-size: 0.62em; line-height: 1.3;
+}
+.reveal .ks-fakta .ks-etk { display: block; font-size: var(--ks-etikett); font-weight: 700; color: var(--ks-dampad); margin-bottom: 0.2em; }
+
+/* Gul titelsida: #+titelfarg: #FAE04B (eller annan färg) */
+.reveal .slides section#sec-title-slide .ks-titelsida.farg .ks-doktyp,
+.reveal .slides section#sec-title-slide .ks-titelsida.farg .ks-overrubrik,
+.reveal .slides section#sec-title-slide .ks-titelsida.farg .ks-undertitel,
+.reveal .slides section#sec-title-slide .ks-titelsida.farg .ks-etk { color: #111111; }
+
+/* ---------------------------------------------------------------------
+   Talarvy och utskrift
+   --------------------------------------------------------------------- */
+
+.reveal aside.notes { display: none; }
+@media print {
+  .reveal .slides section { height: 720px; }
+}
+.reveal .slide-footer {
+  position: fixed;
+  bottom: 12px;
+  left: 16px;
+  z-index: 100;
+  font-size: 18px;
+  text-align: left;
+}
+
+.reveal .slide-footer a {
+  text-decoration: none;
+}
+.reveal .slides section.title-slide .slide-header,
+.reveal .slides section#sec-title-slide .slide-header {
+  display: none;
+}
+.reveal .progress {
+  display: none;
+}
+.reveal .slide-header {
+  justify-content: flex-end;
+}
+.reveal .slide-header .ks-kurs {
+  color: var(--ks-dampad);
+  font-weight: 400;
+}
+.reveal .ks-titelblock h1 {
+  max-width: 32ch;
+}
+.reveal .ks-titelblock .ks-undertitel,
+.reveal .ks-titelblock .ks-overrubrik {
+  max-width: 70ch;
+}
