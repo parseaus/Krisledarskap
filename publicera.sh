@@ -1,13 +1,94 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+shopt -s nullglob
+
+KURS="Krisledarskap"
+KURSKOD="1SÄ12R"
+LARARE="KA"
+
+falt() { sed -n "$1" "$2" | head -n 1; }
 
 {
-  echo '<!DOCTYPE html><html lang="sv"><meta charset="utf-8"><title>Lektioner</title><body><h1>Lektioner</h1><ul>'
-  for f in lektioner/*.html; do
-    echo "<li><a href=\"$f\">$(basename "$f" .html)</a></li>"
-  done
-  echo '</ul></body></html>'
+cat <<EOF
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$KURS</title>
+<style>
+:root {
+  --text: #1c1c1c; --accent: #1f4b73; --yta: #f3f0e8; --dampad: #5e5a54;
+  --linje: #c9c3b8; --markering: #f4e7b0;
+  --serif: "Libertinus Serif", "Linux Libertine O", Georgia, "Times New Roman", serif;
+  --sans: "Libertinus Sans", "Linux Biolinum O", "Helvetica Neue", Arial, sans-serif;
+  --not: 11rem;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body { margin: 0; background: #fff; color: var(--text); font-family: var(--serif); line-height: 1.4; }
+.sida { max-width: 62rem; margin: 0 auto; padding: 3rem 2rem 2.5rem; }
+.rad { display: grid; grid-template-columns: var(--not) 1fr; column-gap: 1.5rem; }
+.etikett { font-family: var(--sans); font-size: .72rem; font-weight: 700; letter-spacing: .06em;
+           text-transform: uppercase; line-height: 1.5; }
+.etikett.accent { color: var(--accent); }
+.etikett.dampad { color: var(--dampad); }
+h1 { font-family: var(--sans); font-size: 1.85rem; line-height: 1.15; margin: 0; }
+.under { font-family: var(--sans); font-size: 1.08rem; color: var(--dampad); margin: .35rem 0 0; }
+.huvud { padding-bottom: 1.6rem; }
+h2 { font-family: var(--sans); font-size: 1.08rem; margin: 1.6rem 0 .5rem; }
+ol { list-style: none; margin: 0; padding: 0; counter-reset: lektion; }
+li { counter-increment: lektion; border-top: 1px solid var(--linje); }
+li a { display: grid; grid-template-columns: var(--not) 1fr; column-gap: 1.5rem; padding: 1rem 0 1.1rem;
+       color: inherit; text-decoration: none; }
+li a:hover, li a:focus-visible { background: var(--yta); }
+.nr::before { content: counter(lektion); display: block; font-family: var(--sans); font-weight: 700;
+              font-size: 1.5rem; line-height: 1.1; color: var(--accent); }
+.titel { display: block; font-family: var(--sans); font-weight: 700; font-size: 1.08rem; line-height: 1.3; }
+li a:hover .titel { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; }
+.beskr { display: block; margin-top: .2rem; color: var(--dampad); font-size: .95rem; }
+.tom { color: var(--dampad); }
+footer { margin-top: 2rem; border-top: 1px solid var(--linje); padding-top: .5rem; }
+@media (max-width: 640px) {
+  .rad, li a { grid-template-columns: 1fr; row-gap: .4rem; }
+  .nr::before { display: inline; margin-right: .6rem; }
+}
+</style>
+</head>
+<body>
+<div class="sida">
+<div class="rad huvud">
+  <div><div class="etikett accent">Lektioner</div><div class="etikett dampad">$KURSKOD</div></div>
+  <div><h1>$KURS</h1><p class="under">Presentationer</p></div>
+</div>
+<ol>
+EOF
+
+n=0
+for f in *.html; do
+  [ "$f" = "index.html" ] && continue
+  n=$((n+1))
+  titel=$(falt 's:.*<title>\(.*\)</title>.*:\1:p' "$f")
+  over=$(falt 's:.*<p class="ks-overrubrik">\(.*\)</p>.*:\1:p' "$f")
+  under=$(falt 's:.*<p class="ks-undertitel">\(.*\)</p>.*:\1:p' "$f")
+  datum=$(falt 's:.*<span class="ks-etk">Datum</span>\([0-9-]*\).*:\1:p' "$f")
+  echo "<li><a href=\"$f\">"
+  echo "<span><span class=\"nr\"></span><span class=\"etikett dampad\">${datum}</span></span>"
+  echo "<span><span class=\"titel\">${titel:-${f%.html}}</span>"
+  [ -n "$over" ]  && echo "<span class=\"beskr\">$over</span>"
+  [ -n "$under" ] && echo "<span class=\"beskr\">$under</span>"
+  echo "</span></a></li>"
+done
+[ "$n" -eq 0 ] && echo '<li><span class="tom">Inga presentationer ännu.</span></li>'
+
+cat <<EOF
+</ol>
+<footer class="etikett dampad">$KURS · $KURSKOD · $LARARE · Uppdaterad $(date +%F)</footer>
+</div>
+</body>
+</html>
+EOF
 } > index.html
 
 git add -A
