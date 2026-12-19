@@ -370,6 +370,7 @@
 .reveal .progress {
   display: none;
 }
+/* Sidhuvud: höger, grått */
 .reveal .slide-header {
   justify-content: flex-end;
 }
@@ -377,6 +378,16 @@
   color: var(--ks-dampad);
   font-weight: 400;
 }
+.reveal .slide-header .ks-kurs a {
+  color: inherit;
+  text-decoration: none;
+}
+.reveal .slide-header .ks-kurs a:hover {
+  color: var(--ks-accent);
+  text-decoration: underline;
+}
+
+/* Titelsidan: längre rader */
 .reveal .ks-titelblock h1 {
   max-width: 32ch;
 }
